@@ -2,6 +2,8 @@
 
 适用条件：Windows 主屏 100% DPI，`SD7Q Master screen` 窗口矩形为 `(380,100)–(1494,941)`（`1114×841`），截图相对坐标 0–1000。窗口或布局变化后须重新用桌面截图量取。
 
+> 建场、Channel List 命名、Gang、Fader 排序、Graphic EQ Insert 等通用流程见 `session-workflow.md`；该文件不含本机固定坐标。
+
 ## 菜单与表单
 
 | 操作 | 相对坐标 |
